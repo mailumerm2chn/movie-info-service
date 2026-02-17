@@ -1,0 +1,3 @@
+io\capgemini\movie_info_service\models\Movie.class
+io\capgemini\movie_info_service\App.class
+io\capgemini\movie_info_service\controller\MovieResource.class
